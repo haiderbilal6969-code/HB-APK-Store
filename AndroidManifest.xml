@@ -1,0 +1,11 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="store.hb.apk" android:versionCode="1" android:versionName="1.0.0">
+ <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="36"/>
+ <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES"/>
+ <uses-permission android:name="android.permission.INTERNET"/>
+ <application android:label="HB APK Store" android:icon="@drawable/icon" android:theme="@style/ThemeHB" android:allowBackup="false" android:usesCleartextTraffic="false" android:fullBackupContent="false">
+  <activity android:name=".Main" android:exported="true" android:windowSoftInputMode="adjustResize">
+   <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+  </activity>
+  <activity android:name=".Result" android:exported="false" android:excludeFromRecents="true" android:theme="@android:style/Theme.Material.Dialog.NoActionBar"/>
+ </application>
+</manifest>

@@ -30,3 +30,9 @@ If the link does not open, paste the following address into F-Droid under Settin
 `https://raw.githubusercontent.com/haiderbilal6969-code/HB-APK-Store/main/fdroid/repo?fingerprint=E794A90FCA7FC9D32AAE2D60570F5AEC3F762A2B1B18AECD2A97BD3F2DC6E671`
 
 ![Scan with F-Droid](fdroid/repo/index.png)
+
+## Build Android 1.0.0
+
+Use a clean checkout, Java 17, Android SDK platform 36, recent Android build tools, Eclipse ECJ and zip. Set TOOLS to the build-tools directory, ANDROID_JAR to platform 36's android.jar and ECJ to the compiler jar. Run `bash build.sh` from the project root. The unsigned output is `out/HB-unsigned.apk`. For your own signed build, provide KEYSTORE and STORE_PASS privately in your environment. Do not commit credentials.
+
+The Android source code and build script are released under [Apache License 2.0](LICENSE). This license does not grant rights to third-party trademarks or listing content. The fdroid directory holds distribution files and is not required to build. The catalog includes proprietary apps. Downloads from linked websites are outside F-Droid review.

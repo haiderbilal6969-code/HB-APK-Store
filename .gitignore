@@ -1,0 +1,8 @@
+out/
+*.p12
+*.jks
+*.keystore
+*.pass
+config.yml
+.env
+local.properties
