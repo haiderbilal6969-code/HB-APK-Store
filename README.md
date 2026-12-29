@@ -1,2 +1,22 @@
-# HB-APK-Store
-HB APK Store for Android · Catalog search and user-confirmed APK and XAPK installation.
+# HB APK Store for Android
+
+[Download the signed APK](https://hb-apk-store-v3.thq-hospital-5216.chatgpt.site/HB-APK-Store.apk) · [GitHub releases](https://github.com/haiderbilal6969-code/HB-APK-Store/releases) · [Privacy policy](https://hb-apk-store-v3.thq-hospital-5216.chatgpt.site/android-privacy.html)
+
+Search 1,088 Android listings offline, save favorites and refresh the catalog on demand. App pages open in your browser so you can review screenshots, versions and available download options.
+
+## Install a package
+
+1. Choose **Install APK or XAPK from files** and select a package you trust.
+2. Compare the displayed package name, version and SHA-256 with the publisher’s details.
+3. Review Android’s confirmation prompt before installing. You can revoke installation access in Android Settings afterward.
+
+Compatible XAPK files must include the base APK and appropriate splits for your device. OBB expansion files and mixed packages are unsupported. The compressed and extracted limits are each 1.5 GiB.
+
+## Release 1.0.0
+
+- Android 8.0 or newer
+- Package ID `store.hb.apk`
+- APK SHA-256 `89f90faa1b88e50e5ed363a50c2eedfca0ca1e99cc835e6337f59c2372e3bc20`
+- Signing certificate SHA-256 `05225e251319612a39896a7704dc609faa9ead5c472f53e3b2c68e78392d2bcb`
+
+This repository distributes official builds from HB Digital Services. For support, email [haiderbilal6969@gmail.com](mailto:haiderbilal6969@gmail.com).
