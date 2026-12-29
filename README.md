@@ -20,3 +20,13 @@ Compatible XAPK files must include the base APK and appropriate splits for your 
 - Signing certificate SHA-256 `05225e251319612a39896a7704dc609faa9ead5c472f53e3b2c68e78392d2bcb`
 
 This repository distributes official builds from HB Digital Services. For support, email [haiderbilal6969@gmail.com](mailto:haiderbilal6969@gmail.com).
+
+## F-Droid
+
+[Add the independent HB repository](https://fdroid.link/#https://raw.githubusercontent.com/haiderbilal6969-code/HB-APK-Store/main/fdroid/repo?fingerprint=E794A90FCA7FC9D32AAE2D60570F5AEC3F762A2B1B18AECD2A97BD3F2DC6E671) in a client that supports the v2 index. Confirm the repository, refresh and search for **HB APK Store**. HB signs this repository and distributes its own Android release. This is separate from the main F-Droid collection.
+
+If the link does not open, paste the following address into F-Droid under Settings → Repositories → Add.
+
+`https://raw.githubusercontent.com/haiderbilal6969-code/HB-APK-Store/main/fdroid/repo?fingerprint=E794A90FCA7FC9D32AAE2D60570F5AEC3F762A2B1B18AECD2A97BD3F2DC6E671`
+
+![Scan with F-Droid](fdroid/repo/index.png)
